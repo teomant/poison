@@ -75,6 +75,14 @@ def assert_guest_layout(driver, guest_count):
             height: cards[0].querySelector('.portrait').getBoundingClientRect().height,
             badges: cards.map(card => Number(card.querySelector('.guest-number').textContent)),
             seats: cards.map(card => card.querySelector('.guest-seat').textContent),
+            seatsBelowPortraits: cards.every(card => {
+                const seat = card.querySelector('.guest-seat').getBoundingClientRect();
+                const portrait = card.querySelector('.portrait').getBoundingClientRect();
+                return seat.height > 0 && seat.top >= portrait.bottom && seat.right <= card.getBoundingClientRect().right;
+            }),
+            tagsFit: cards.every(card => [...card.querySelectorAll('.guest-tags > span')].every(tag =>
+                tag.getBoundingClientRect().right <= card.getBoundingClientRect().right && tag.scrollWidth <= tag.clientWidth
+            )),
             visibleTraits: cards.every(card => [...card.querySelectorAll('.trait')].every(
                 trait => trait.getBoundingClientRect().height > 0 && !trait.closest('details:not([open])')
             )),
@@ -84,8 +92,10 @@ def assert_guest_layout(driver, guest_count):
     assert layout["rows"] == [columns] * (guest_count // columns), layout
     assert layout["height"] >= 85, layout
     assert layout["visibleTraits"], layout
+    assert layout["seatsBelowPortraits"], layout
+    assert layout["tagsFit"], layout
     assert sorted(layout["badges"]) == list(range(1, guest_count + 1))
-    assert layout["seats"] == [f"Место № {i}" for i in range(1, guest_count + 1)]
+    assert layout["seats"] == [f"Место {i}" for i in range(1, guest_count + 1)]
 
 
 def assert_view(driver, scenario, step, player):
@@ -116,6 +126,7 @@ def assert_view(driver, scenario, step, player):
         return [...document.querySelectorAll('.guest')].map(card => ({
             id: card.dataset.guest,
             number: Number(card.querySelector('.guest-number').textContent),
+            seat: card.querySelector('.guest-seat').textContent,
             traits: Object.fromEntries([...card.querySelectorAll('.trait')].map(trait => [
                 trait.dataset.trait, trait.querySelector('dd').textContent
             ])),
@@ -135,6 +146,7 @@ def assert_view(driver, scenario, step, player):
         assert card["number"] == numbers[card["id"]]
         assert card["preference"] == expected_markers.get(card["id"])
         traits = guests[card["id"]]
+        assert card["seat"] == f"Место {traits['seat']}"
         assert card["traits"] == {
             key: "без убора" if key == "hat" and value == "без головного убора" else str(value)
             for key, value in traits.items() if key != "seat"
@@ -398,6 +410,7 @@ def browser_checks(driver, base, screenshots):
             assert_view(driver, case, 1, 2)
             by_id(driver, "tab-letters").send_keys(Keys.ARROW_LEFT)
             assert is_visible(driver, "feast-panel")
+            assert_guest_layout(driver, case["guest_count"])
             screenshot(driver, screenshots, "mobile-feast.png", framed=True)
             driver.execute_script("document.querySelector('.guests-panel').scrollIntoView()")
             screenshot(driver, screenshots, "mobile-guests.png", framed=True)

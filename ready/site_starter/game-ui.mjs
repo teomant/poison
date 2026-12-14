@@ -177,9 +177,6 @@ function guestsPanel(view, assets) {
       img.dataset.layer = layer;
       portrait.append(img);
     }
-    if (guest.traits.seat !== undefined) {
-      portrait.append(element('span', `Место № ${guest.traits.seat}`, 'guest-seat'));
-    }
     const name = element('h3');
     name.setAttribute('aria-label', `Гость № ${guest.number}, ${guest.name}`);
     name.append(element('span', String(guest.number), 'guest-number'), element('span', guest.name));
@@ -189,12 +186,13 @@ function guestsPanel(view, assets) {
     profile.append(profileName, element('p', guest.title, 'guest-title'));
     item.dataset.guest = guest.id;
     item.append(portrait, profile);
-    const category = auctionInfo.get(guest.id);
-    if (category) {
-      const tags = element('div', undefined, 'guest-tags');
-      tags.append(preferenceBadge(category));
-      item.append(tags);
+    const tags = element('div', undefined, 'guest-tags');
+    if (guest.traits.seat !== undefined) {
+      tags.append(element('span', `Место ${guest.traits.seat}`, 'guest-seat'));
     }
+    const category = auctionInfo.get(guest.id);
+    if (category) tags.append(preferenceBadge(category));
+    if (tags.childElementCount) item.append(tags);
     const traits = guestTraits(guest.traits, assets);
     if (traits.childElementCount) item.append(traits);
     list.append(item);

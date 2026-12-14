@@ -3,6 +3,7 @@ import argparse
 import json
 import re
 import shutil
+from hashlib import sha256
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
@@ -56,7 +57,13 @@ def stage_site(staging):
     rules_html = markdown.markdown(rules, extensions=["tables"])
     template = (CLIENT / "rules-template.html").read_text(encoding="utf-8")
     (staging / "rules.html").write_text(template.replace("<!-- RULES -->", rules_html), encoding="utf-8")
-    shutil.copyfile(READY / "print/player_sheet_aligned.pdf", staging / "player-sheet.pdf")
+    player_sheet = (READY / "print/player_sheet_aligned.pdf").read_bytes()
+    (staging / "player-sheet.pdf").write_bytes(player_sheet)
+    sheet_link = f'href="./player-sheet.pdf?v={sha256(player_sheet).hexdigest()[:12]}"'
+    for name in ("index.html", "rules.html"):
+        page = staging / name
+        html = page.read_text(encoding="utf-8")
+        page.write_text(html.replace('href="./player-sheet.pdf"', sheet_link), encoding="utf-8")
     (staging / ".nojekyll").write_text(MARKER, encoding="utf-8")
     return len(release)
 
