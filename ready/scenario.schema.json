@@ -1,0 +1,502 @@
+{
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "title",
+    "player_count",
+    "guest_count",
+    "stage_count",
+    "rules",
+    "features",
+    "guests",
+    "food_catalog",
+    "dishes",
+    "public_events",
+    "orders",
+    "messages",
+    "timeline",
+    "source"
+  ],
+  "properties": {
+    "schema_version": {
+      "enum": [
+        "0.3.1",
+        "0.3.2",
+        "0.3.4",
+        "0.3.5",
+        "0.4.0"
+      ]
+    },
+    "id": {
+      "type": "string"
+    },
+    "data_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string"
+    },
+    "player_count": {
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 6
+    },
+    "guest_count": {
+      "enum": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "stage_count": {
+      "const": 4
+    },
+    "rules": {
+      "type": "object",
+      "required": [
+        "starting_money",
+        "stage_income",
+        "budget_policy",
+        "carry_limit",
+        "tiebreak",
+        "death_threshold",
+        "hurt_threshold",
+        "effects",
+        "score",
+        "stage_lengths",
+        "stage_slots"
+      ],
+      "properties": {
+        "starting_money": {
+          "type": "integer"
+        },
+        "stage_income": {
+          "type": "integer"
+        },
+        "stage_income_by_stage": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "budget_policy": {
+          "type": "string"
+        },
+        "carry_limit": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "tiebreak": {
+          "type": "string"
+        },
+        "death_threshold": {
+          "type": "integer"
+        },
+        "hurt_threshold": {
+          "type": "integer"
+        },
+        "effects": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "score": {
+          "type": "object"
+        },
+        "stage_lengths": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "stage_slots": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "features": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "guests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "title",
+          "portrait_key",
+          "public_initial",
+          "hidden_initial",
+          "preferences"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "portrait_key": {
+            "type": "string"
+          },
+          "public_initial": {
+            "type": "object"
+          },
+          "hidden_initial": {
+            "type": "object"
+          },
+          "preferences": {
+            "type": "object"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "food_catalog": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "dishes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "food_id",
+          "name",
+          "stage",
+          "index",
+          "auction_slots",
+          "eaters",
+          "public_preferences"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "food_id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "stage": {
+            "type": "integer"
+          },
+          "index": {
+            "type": "integer"
+          },
+          "auction_slots": {
+            "type": "integer"
+          },
+          "eaters": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "public_preferences": {
+            "type": "object",
+            "required": [
+              "love",
+              "neutral",
+              "dislike"
+            ],
+            "properties": {
+              "love": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "interested": {
+                "type": "array",
+                "uniqueItems": true,
+                "items": {
+                  "type": "string"
+                }
+              },
+              "neutral": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "dislike": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "public_events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "before_dish",
+          "text",
+          "changes"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "before_dish": {
+            "type": "integer"
+          },
+          "text": {
+            "type": "string"
+          },
+          "changes": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "orders": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "signature",
+          "roles",
+          "motivation"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "signature": {
+            "type": "string"
+          },
+          "roles": {
+            "type": "object",
+            "required": [
+              "patron",
+              "main",
+              "side1",
+              "side2",
+              "ally"
+            ],
+            "properties": {
+              "patron": {
+                "type": "string"
+              },
+              "main": {
+                "type": "string"
+              },
+              "side1": {
+                "type": "string"
+              },
+              "side2": {
+                "type": "string"
+              },
+              "ally": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": true
+          },
+          "motivation": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "messages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "before_dish",
+          "signature",
+          "order_id",
+          "intended_recipient",
+          "actual_recipient",
+          "text",
+          "conditions",
+          "dish_facts"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "before_dish": {
+            "type": "integer"
+          },
+          "signature": {
+            "type": "string"
+          },
+          "order_id": {
+            "type": "string"
+          },
+          "intended_recipient": {
+            "type": "string"
+          },
+          "actual_recipient": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "visual_cues": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["phrase", "field", "value"],
+              "properties": {
+                "phrase": {"type": "string"},
+                "field": {"enum": ["robe", "banner", "emblem"]},
+                "value": {"type": "string"}
+              },
+              "additionalProperties": false
+            }
+          },
+          "conditions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "role",
+                "field",
+                "op",
+                "value",
+                "snapshot_before_dish"
+              ],
+              "properties": {
+                "role": {
+                  "type": "string"
+                },
+                "field": {
+                  "type": "string"
+                },
+                "op": {
+                  "enum": [
+                    "eq",
+                    "ne"
+                  ]
+                },
+                "value": {
+                  "type": "string"
+                },
+                "snapshot_before_dish": {
+                  "type": "integer"
+                }
+              },
+              "additionalProperties": true
+            }
+          },
+          "dish_facts": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "dish_id",
+                "guest_id",
+                "eats"
+              ],
+              "properties": {
+                "dish_id": {
+                  "type": "string"
+                },
+                "guest_id": {
+                  "type": "string"
+                },
+                "eats": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": true
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "type"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "briefing",
+              "before",
+              "after",
+              "final"
+            ]
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "source": {
+      "type": "object"
+    },
+    "prologue": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "additionalProperties": true,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

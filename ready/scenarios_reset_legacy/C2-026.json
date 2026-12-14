@@ -1,0 +1,1244 @@
+{
+  "schema_version": "0.3.0",
+  "id": "C2-026",
+  "title": "Вечер закрытых ворот",
+  "player_count": 2,
+  "guest_count": 6,
+  "stage_count": 4,
+  "rules": {
+    "starting_money": 0,
+    "stage_income": 35,
+    "budget_policy": "stage_reset",
+    "carry_limit": 0,
+    "tiebreak": "final_stage_unspent",
+    "death_threshold": 2,
+    "hurt_threshold": 1,
+    "effects": [
+      -1,
+      0,
+      1
+    ],
+    "score": {
+      "main": [
+        0,
+        2,
+        5
+      ],
+      "side1": [
+        0,
+        1,
+        2
+      ],
+      "side2": [
+        0,
+        1,
+        2
+      ],
+      "ally": [
+        2,
+        1,
+        0
+      ]
+    }
+  },
+  "features": [
+    "emblem",
+    "hat",
+    "jewel",
+    "item"
+  ],
+  "guests": [
+    {
+      "id": "A",
+      "name": "Чжао Линь",
+      "title": "Советник по торговле",
+      "portrait_key": "d",
+      "public_initial": {
+        "seat": 5,
+        "emblem": "лотос",
+        "hat": "корона",
+        "jewel": "брошь"
+      },
+      "hidden_initial": {
+        "item": "без предмета"
+      },
+      "preferences": {
+        "F16": "neutral",
+        "F03": "neutral",
+        "F12": "love",
+        "F08": "neutral",
+        "F02": "love",
+        "F15": "neutral",
+        "F13": "love",
+        "F11": "love",
+        "F09": "dislike",
+        "F14": "love",
+        "F07": "neutral",
+        "F04": "love",
+        "F01": "neutral",
+        "F05": "dislike",
+        "F06": "dislike",
+        "F10": "dislike"
+      }
+    },
+    {
+      "id": "B",
+      "name": "Лян Вэнь",
+      "title": "Начальник дворцовой стражи",
+      "portrait_key": "b",
+      "public_initial": {
+        "seat": 2,
+        "emblem": "тигр",
+        "hat": "корона",
+        "jewel": "брошь"
+      },
+      "hidden_initial": {
+        "item": "чаша"
+      },
+      "preferences": {
+        "F16": "neutral",
+        "F03": "neutral",
+        "F12": "neutral",
+        "F08": "love",
+        "F02": "love",
+        "F15": "neutral",
+        "F13": "neutral",
+        "F11": "neutral",
+        "F09": "neutral",
+        "F14": "love",
+        "F07": "neutral",
+        "F04": "dislike",
+        "F01": "dislike",
+        "F05": "neutral",
+        "F06": "love",
+        "F10": "neutral"
+      }
+    },
+    {
+      "id": "C",
+      "name": "Цай Вэй",
+      "title": "Хранитель дворцовой печати",
+      "portrait_key": "c",
+      "public_initial": {
+        "seat": 6,
+        "emblem": "лотос",
+        "hat": "круглая шапка",
+        "jewel": "ожерелье"
+      },
+      "hidden_initial": {
+        "item": "свиток"
+      },
+      "preferences": {
+        "F16": "love",
+        "F03": "neutral",
+        "F12": "dislike",
+        "F08": "love",
+        "F02": "neutral",
+        "F15": "love",
+        "F13": "neutral",
+        "F11": "neutral",
+        "F09": "dislike",
+        "F14": "neutral",
+        "F07": "love",
+        "F04": "neutral",
+        "F01": "neutral",
+        "F05": "dislike",
+        "F06": "neutral",
+        "F10": "love"
+      }
+    },
+    {
+      "id": "D",
+      "name": "Вэй Цзюнь",
+      "title": "Посланник западных провинций",
+      "portrait_key": "a",
+      "public_initial": {
+        "seat": 3,
+        "emblem": "журавль",
+        "hat": "высокая шапка",
+        "jewel": "без украшения"
+      },
+      "hidden_initial": {
+        "item": "свиток"
+      },
+      "preferences": {
+        "F16": "love",
+        "F03": "neutral",
+        "F12": "neutral",
+        "F08": "neutral",
+        "F02": "neutral",
+        "F15": "neutral",
+        "F13": "neutral",
+        "F11": "neutral",
+        "F09": "love",
+        "F14": "neutral",
+        "F07": "neutral",
+        "F04": "dislike",
+        "F01": "love",
+        "F05": "love",
+        "F06": "dislike",
+        "F10": "dislike"
+      }
+    },
+    {
+      "id": "E",
+      "name": "Ло Чэнь",
+      "title": "Главный архивист",
+      "portrait_key": "f",
+      "public_initial": {
+        "seat": 1,
+        "emblem": "журавль",
+        "hat": "высокая шапка",
+        "jewel": "ожерелье"
+      },
+      "hidden_initial": {
+        "item": "без предмета"
+      },
+      "preferences": {
+        "F16": "neutral",
+        "F03": "love",
+        "F12": "dislike",
+        "F08": "dislike",
+        "F02": "neutral",
+        "F15": "neutral",
+        "F13": "love",
+        "F11": "neutral",
+        "F09": "love",
+        "F14": "neutral",
+        "F07": "neutral",
+        "F04": "neutral",
+        "F01": "dislike",
+        "F05": "neutral",
+        "F06": "neutral",
+        "F10": "love"
+      }
+    },
+    {
+      "id": "F",
+      "name": "Сун Жэнь",
+      "title": "Распорядитель церемоний",
+      "portrait_key": "e",
+      "public_initial": {
+        "seat": 4,
+        "emblem": "тигр",
+        "hat": "круглая шапка",
+        "jewel": "без украшения"
+      },
+      "hidden_initial": {
+        "item": "чаша"
+      },
+      "preferences": {
+        "F16": "neutral",
+        "F03": "love",
+        "F12": "love",
+        "F08": "dislike",
+        "F02": "neutral",
+        "F15": "love",
+        "F13": "neutral",
+        "F11": "love",
+        "F09": "neutral",
+        "F14": "neutral",
+        "F07": "love",
+        "F04": "love",
+        "F01": "love",
+        "F05": "love",
+        "F06": "love",
+        "F10": "neutral"
+      }
+    }
+  ],
+  "food_catalog": [
+    {
+      "id": "F01",
+      "name": "Золотистые пельмени"
+    },
+    {
+      "id": "F02",
+      "name": "Рисовые лепёшки"
+    },
+    {
+      "id": "F03",
+      "name": "Цитрусовый десерт"
+    },
+    {
+      "id": "F04",
+      "name": "Запечённая тыква"
+    },
+    {
+      "id": "F05",
+      "name": "Нефритовые овощи"
+    },
+    {
+      "id": "F06",
+      "name": "Лапша с кунжутом"
+    },
+    {
+      "id": "F07",
+      "name": "Суп с кореньями"
+    },
+    {
+      "id": "F08",
+      "name": "Паровые булочки"
+    },
+    {
+      "id": "F09",
+      "name": "Чай с османтусом"
+    },
+    {
+      "id": "F10",
+      "name": "Лунный рис"
+    },
+    {
+      "id": "F11",
+      "name": "Имбирное печенье"
+    },
+    {
+      "id": "F12",
+      "name": "Жасминовый чай"
+    },
+    {
+      "id": "F13",
+      "name": "Кунжутные шарики"
+    },
+    {
+      "id": "F14",
+      "name": "Пирожки с фасолью"
+    },
+    {
+      "id": "F15",
+      "name": "Персиковое желе"
+    },
+    {
+      "id": "F16",
+      "name": "Сладкий рис"
+    }
+  ],
+  "dishes": [
+    {
+      "id": "D01",
+      "food_id": "F16",
+      "name": "Сладкий рис",
+      "stage": 1,
+      "index": 1,
+      "auction_slots": 1,
+      "eaters": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "public_preferences": {
+        "love": [
+          "C",
+          "D"
+        ],
+        "neutral": [
+          "A",
+          "B",
+          "E",
+          "F"
+        ],
+        "dislike": []
+      }
+    },
+    {
+      "id": "D02",
+      "food_id": "F03",
+      "name": "Цитрусовый десерт",
+      "stage": 1,
+      "index": 2,
+      "auction_slots": 1,
+      "eaters": [
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "public_preferences": {
+        "love": [
+          "E",
+          "F"
+        ],
+        "neutral": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "dislike": []
+      }
+    },
+    {
+      "id": "D03",
+      "food_id": "F12",
+      "name": "Жасминовый чай",
+      "stage": 1,
+      "index": 3,
+      "auction_slots": 1,
+      "eaters": [
+        "A",
+        "B",
+        "D",
+        "F"
+      ],
+      "public_preferences": {
+        "love": [
+          "A",
+          "F"
+        ],
+        "neutral": [
+          "B",
+          "D"
+        ],
+        "dislike": [
+          "C",
+          "E"
+        ]
+      }
+    },
+    {
+      "id": "D04",
+      "food_id": "F08",
+      "name": "Паровые булочки",
+      "stage": 2,
+      "index": 4,
+      "auction_slots": 1,
+      "eaters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "public_preferences": {
+        "love": [
+          "B",
+          "C"
+        ],
+        "neutral": [
+          "A",
+          "D"
+        ],
+        "dislike": [
+          "E",
+          "F"
+        ]
+      }
+    },
+    {
+      "id": "D05",
+      "food_id": "F02",
+      "name": "Рисовые лепёшки",
+      "stage": 2,
+      "index": 5,
+      "auction_slots": 1,
+      "eaters": [
+        "A",
+        "B",
+        "E",
+        "F"
+      ],
+      "public_preferences": {
+        "love": [
+          "A",
+          "B"
+        ],
+        "neutral": [
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "dislike": []
+      }
+    },
+    {
+      "id": "D06",
+      "food_id": "F15",
+      "name": "Персиковое желе",
+      "stage": 2,
+      "index": 6,
+      "auction_slots": 2,
+      "eaters": [
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "public_preferences": {
+        "love": [
+          "C",
+          "F"
+        ],
+        "neutral": [
+          "A",
+          "B",
+          "D",
+          "E"
+        ],
+        "dislike": []
+      }
+    },
+    {
+      "id": "D07",
+      "food_id": "F13",
+      "name": "Кунжутные шарики",
+      "stage": 3,
+      "index": 7,
+      "auction_slots": 1,
+      "eaters": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "public_preferences": {
+        "love": [
+          "A",
+          "E"
+        ],
+        "neutral": [
+          "B",
+          "C",
+          "D",
+          "F"
+        ],
+        "dislike": []
+      }
+    },
+    {
+      "id": "D08",
+      "food_id": "F11",
+      "name": "Имбирное печенье",
+      "stage": 3,
+      "index": 8,
+      "auction_slots": 2,
+      "eaters": [
+        "A",
+        "C",
+        "D",
+        "F"
+      ],
+      "public_preferences": {
+        "love": [
+          "A",
+          "F"
+        ],
+        "neutral": [
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "dislike": []
+      }
+    },
+    {
+      "id": "D09",
+      "food_id": "F09",
+      "name": "Чай с османтусом",
+      "stage": 3,
+      "index": 9,
+      "auction_slots": 1,
+      "eaters": [
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "public_preferences": {
+        "love": [
+          "D",
+          "E"
+        ],
+        "neutral": [
+          "B",
+          "F"
+        ],
+        "dislike": [
+          "A",
+          "C"
+        ]
+      }
+    },
+    {
+      "id": "D10",
+      "food_id": "F14",
+      "name": "Пирожки с фасолью",
+      "stage": 4,
+      "index": 10,
+      "auction_slots": 2,
+      "eaters": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "public_preferences": {
+        "love": [
+          "A",
+          "B"
+        ],
+        "neutral": [
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "dislike": []
+      }
+    },
+    {
+      "id": "D11",
+      "food_id": "F07",
+      "name": "Суп с кореньями",
+      "stage": 4,
+      "index": 11,
+      "auction_slots": 2,
+      "eaters": [
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "public_preferences": {
+        "love": [
+          "C",
+          "F"
+        ],
+        "neutral": [
+          "A",
+          "B",
+          "D",
+          "E"
+        ],
+        "dislike": []
+      }
+    },
+    {
+      "id": "D12",
+      "food_id": "F04",
+      "name": "Запечённая тыква",
+      "stage": 4,
+      "index": 12,
+      "auction_slots": 1,
+      "eaters": [
+        "A",
+        "C",
+        "E",
+        "F"
+      ],
+      "public_preferences": {
+        "love": [
+          "A",
+          "F"
+        ],
+        "neutral": [
+          "C",
+          "E"
+        ],
+        "dislike": [
+          "B",
+          "D"
+        ]
+      }
+    }
+  ],
+  "public_events": [
+    {
+      "id": "E1",
+      "before_dish": 1,
+      "text": "В зале зажигают фонари. Гости приветствуют друг друга согласно этикету.",
+      "changes": []
+    },
+    {
+      "id": "E2",
+      "before_dish": 4,
+      "text": "После приветственной церемонии гости берут свои личные вещи. Теперь видно, кто что держит.",
+      "changes": [
+        {
+          "guest_id": "A",
+          "field": "item",
+          "value": "без предмета"
+        },
+        {
+          "guest_id": "B",
+          "field": "item",
+          "value": "чаша"
+        },
+        {
+          "guest_id": "C",
+          "field": "item",
+          "value": "свиток"
+        },
+        {
+          "guest_id": "D",
+          "field": "item",
+          "value": "свиток"
+        },
+        {
+          "guest_id": "E",
+          "field": "item",
+          "value": "без предмета"
+        },
+        {
+          "guest_id": "F",
+          "field": "item",
+          "value": "чаша"
+        }
+      ]
+    },
+    {
+      "id": "E3",
+      "before_dish": 6,
+      "text": "Служители заменяют погасшие свечи, и разговоры возобновляются. Цай Вэй и Ло Чэнь вместе присутствовали на прошлогодней церемонии.",
+      "changes": []
+    },
+    {
+      "id": "E4",
+      "before_dish": 7,
+      "text": "По дворцовому этикету гости Вэй Цзюнь и Ло Чэнь меняются местами.",
+      "changes": [
+        {
+          "guest_id": "D",
+          "field": "seat",
+          "value": 1
+        },
+        {
+          "guest_id": "E",
+          "field": "seat",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "E5",
+      "before_dish": 10,
+      "text": "Удар гонга возвещает заключительную часть вечера.",
+      "changes": []
+    }
+  ],
+  "orders": [
+    {
+      "id": "P1",
+      "signature": "Три волны",
+      "roles": {
+        "patron": "A",
+        "main": "B",
+        "side1": "E",
+        "side2": "C",
+        "ally": "D"
+      },
+      "motivation": "Чжао Линь считает, что Лян Вэнь готовит унизительное решение совета. Ло Чэнь и Цай Вэй могут ему помочь. На Вэй Цзюнь наниматель рассчитывает после пира."
+    },
+    {
+      "id": "P2",
+      "signature": "Две горы",
+      "roles": {
+        "patron": "F",
+        "main": "E",
+        "side1": "A",
+        "side2": "C",
+        "ally": "D"
+      },
+      "motivation": "Сун Жэнь опасается потери влияния: Ло Чэнь оспаривает его полномочия, Чжао Линь и Цай Вэй поддерживают соперника, а Вэй Цзюнь хранит его доверенные бумаги."
+    }
+  ],
+  "messages": [
+    {
+      "id": "P1-01",
+      "before_dish": 1,
+      "signature": "Три волны",
+      "order_id": "P1",
+      "intended_recipient": "P1",
+      "actual_recipient": "P1",
+      "text": "Печати на бумаге пока достаточно. Если всё же захочешь найти меня среди гостей, ищи того, кто не в круглой шапке.\n\nМне было бы спокойнее, если бы человек, который не носит ожерелья, больше не омрачал наши праздники.\n\nО сегодняшней подаче мне сообщили одну подробность: Лян Вэнь пропустит блюдо «Сладкий рис».\n\nВыделенное серебро предназначено для этой перемены пира. Если оно останется нетронутым, при дворе начнут задавать вопросы. Не рассчитывай перенести остаток на следующую перемену.",
+      "conditions": [
+        {
+          "role": "patron",
+          "field": "hat",
+          "op": "ne",
+          "value": "круглая шапка",
+          "snapshot_before_dish": 1
+        },
+        {
+          "role": "main",
+          "field": "jewel",
+          "op": "ne",
+          "value": "ожерелье",
+          "snapshot_before_dish": 1
+        }
+      ],
+      "dish_facts": [
+        {
+          "dish_id": "D01",
+          "guest_id": "B",
+          "eats": false
+        }
+      ]
+    },
+    {
+      "id": "P2-01",
+      "before_dish": 1,
+      "signature": "Две горы",
+      "order_id": "P2",
+      "intended_recipient": "P2",
+      "actual_recipient": "P2",
+      "text": "Не разыскивай меня у входа. Среди приглашённых твой наниматель не носит знака журавля.\n\nЕсть среди гостей тот, кому не место при дворе. Он носит украшение. Полагаю, большего объяснения пока не требуется.\n\nО сегодняшней подаче мне сообщили одну подробность: Лян Вэнь пропустит блюдо «Сладкий рис».\n\nВыделенное серебро предназначено для этой перемены пира. Если оно останется нетронутым, при дворе начнут задавать вопросы. Не рассчитывай перенести остаток на следующую перемену.",
+      "conditions": [
+        {
+          "role": "patron",
+          "field": "emblem",
+          "op": "ne",
+          "value": "журавль",
+          "snapshot_before_dish": 1
+        },
+        {
+          "role": "main",
+          "field": "jewel",
+          "op": "ne",
+          "value": "без украшения",
+          "snapshot_before_dish": 1
+        }
+      ],
+      "dish_facts": [
+        {
+          "dish_id": "D01",
+          "guest_id": "B",
+          "eats": false
+        }
+      ]
+    },
+    {
+      "id": "P1-02",
+      "before_dish": 2,
+      "signature": "Три волны",
+      "order_id": "P1",
+      "intended_recipient": "P1",
+      "actual_recipient": "P1",
+      "text": "Присмотрись к столу. Есть одна деталь: гость Цай Вэй попробует блюдо «Цитрусовый десерт».",
+      "conditions": [],
+      "dish_facts": [
+        {
+          "dish_id": "D02",
+          "guest_id": "C",
+          "eats": true
+        }
+      ]
+    },
+    {
+      "id": "P2-02",
+      "before_dish": 2,
+      "signature": "Две горы",
+      "order_id": "P2",
+      "intended_recipient": "P2",
+      "actual_recipient": "P2",
+      "text": "Небольшая любезность, пока ты привыкаешь к залу. Гость Цай Вэй попробует блюдо «Цитрусовый десерт». Запомни это.",
+      "conditions": [],
+      "dish_facts": [
+        {
+          "dish_id": "D02",
+          "guest_id": "C",
+          "eats": true
+        }
+      ]
+    },
+    {
+      "id": "P1-04",
+      "before_dish": 4,
+      "signature": "Три волны",
+      "order_id": "P1",
+      "intended_recipient": "P1",
+      "actual_recipient": "P1",
+      "text": "К этому часу тебе уже пора узнавать своего нанимателя. Этот гость с пустыми руками.\n\nНе отвлекайся на остальных. Тот, кого я просил убрать первым, держит чашу.\n\nКстати, о нынешнем блюде: Чжао Линь попробует «Паровые булочки».",
+      "conditions": [
+        {
+          "role": "patron",
+          "field": "item",
+          "op": "eq",
+          "value": "без предмета",
+          "snapshot_before_dish": 4
+        },
+        {
+          "role": "main",
+          "field": "item",
+          "op": "eq",
+          "value": "чаша",
+          "snapshot_before_dish": 4
+        }
+      ],
+      "dish_facts": [
+        {
+          "dish_id": "D04",
+          "guest_id": "A",
+          "eats": true
+        }
+      ]
+    },
+    {
+      "id": "P2-04",
+      "before_dish": 4,
+      "signature": "Две горы",
+      "order_id": "P2",
+      "intended_recipient": "P2",
+      "actual_recipient": "P2",
+      "text": "Пора приглядеться к тому, кто обещал тебе плату. Этот гость держит чашу.\n\nЗапомни вторую примету моей главной цели: этот гость с пустыми руками.\n\nКстати, о нынешнем блюде: Чжао Линь попробует «Паровые булочки».",
+      "conditions": [
+        {
+          "role": "patron",
+          "field": "item",
+          "op": "eq",
+          "value": "чаша",
+          "snapshot_before_dish": 4
+        },
+        {
+          "role": "main",
+          "field": "item",
+          "op": "eq",
+          "value": "без предмета",
+          "snapshot_before_dish": 4
+        }
+      ],
+      "dish_facts": [
+        {
+          "dish_id": "D04",
+          "guest_id": "A",
+          "eats": true
+        }
+      ]
+    },
+    {
+      "id": "P1-05",
+      "before_dish": 5,
+      "signature": "Три волны",
+      "order_id": "P1",
+      "intended_recipient": "P1",
+      "actual_recipient": "P1",
+      "text": "Сведения о вкусах не всегда достаточны. Сегодня гость Цай Вэй пропустит блюдо «Рисовые лепёшки».",
+      "conditions": [],
+      "dish_facts": [
+        {
+          "dish_id": "D05",
+          "guest_id": "C",
+          "eats": false
+        }
+      ]
+    },
+    {
+      "id": "P2-05",
+      "before_dish": 5,
+      "signature": "Две горы",
+      "order_id": "P2",
+      "intended_recipient": "P2",
+      "actual_recipient": "P2",
+      "text": "Оставлю тебе ещё одну полезную подробность: гость Вэй Цзюнь пропустит блюдо «Рисовые лепёшки». Не заставляй меня повторять.",
+      "conditions": [],
+      "dish_facts": [
+        {
+          "dish_id": "D05",
+          "guest_id": "D",
+          "eats": false
+        }
+      ]
+    },
+    {
+      "id": "P1-07",
+      "before_dish": 7,
+      "signature": "Три волны",
+      "order_id": "P1",
+      "intended_recipient": "P1",
+      "actual_recipient": "P1",
+      "text": "Сколько ещё примет тебе нужно? Главный наш враг носит брошь.\n\nОтдельная просьба касается гостя по имени Ло Чэнь. Его устранение тоже будет оплачено.",
+      "conditions": [
+        {
+          "role": "main",
+          "field": "jewel",
+          "op": "eq",
+          "value": "брошь",
+          "snapshot_before_dish": 7
+        },
+        {
+          "role": "side1",
+          "field": "id",
+          "op": "eq",
+          "value": "E",
+          "snapshot_before_dish": 7
+        }
+      ],
+      "dish_facts": []
+    },
+    {
+      "id": "P2-07",
+      "before_dish": 7,
+      "signature": "Две горы",
+      "order_id": "P2",
+      "intended_recipient": "P2",
+      "actual_recipient": "P2",
+      "text": "Сколько ещё примет тебе нужно? Главный наш враг носит ожерелье.\n\nОтдельная просьба касается гостя по имени Чжао Линь. Его устранение тоже будет оплачено.",
+      "conditions": [
+        {
+          "role": "main",
+          "field": "jewel",
+          "op": "eq",
+          "value": "ожерелье",
+          "snapshot_before_dish": 7
+        },
+        {
+          "role": "side1",
+          "field": "id",
+          "op": "eq",
+          "value": "A",
+          "snapshot_before_dish": 7
+        }
+      ],
+      "dish_facts": []
+    },
+    {
+      "id": "P1-08",
+      "before_dish": 8,
+      "signature": "Три волны",
+      "order_id": "P1",
+      "intended_recipient": "P1",
+      "actual_recipient": "P2",
+      "text": "Не забывай: моё главное поручение касается гостя по имени Лян Вэнь. Остальное не столь важно.",
+      "conditions": [
+        {
+          "role": "main",
+          "field": "id",
+          "op": "eq",
+          "value": "B",
+          "snapshot_before_dish": 8
+        }
+      ],
+      "dish_facts": []
+    },
+    {
+      "id": "P2-08",
+      "before_dish": 8,
+      "signature": "Две горы",
+      "order_id": "P2",
+      "intended_recipient": "P2",
+      "actual_recipient": "P1",
+      "text": "Не перепутай поручения: прежде всего меня интересует Ло Чэнь.",
+      "conditions": [
+        {
+          "role": "main",
+          "field": "id",
+          "op": "eq",
+          "value": "E",
+          "snapshot_before_dish": 8
+        }
+      ],
+      "dish_facts": []
+    },
+    {
+      "id": "P1-10",
+      "before_dish": 10,
+      "signature": "Три волны",
+      "order_id": "P1",
+      "intended_recipient": "P1",
+      "actual_recipient": "P1",
+      "text": "Последний раз: тот, кто обещал тебе плату, носит знак лотоса.\n\nЗапомни и второе дополнительное имя: Цай Вэй.\n\nА вот мой союзник держит свиток. Его следует сохранить.\n\nЕсли и теперь неясно: я — Чжао Линь. Моё главное поручение касается гостя по имени Лян Вэнь.",
+      "conditions": [
+        {
+          "role": "patron",
+          "field": "emblem",
+          "op": "eq",
+          "value": "лотос",
+          "snapshot_before_dish": 10
+        },
+        {
+          "role": "side2",
+          "field": "id",
+          "op": "eq",
+          "value": "C",
+          "snapshot_before_dish": 10
+        },
+        {
+          "role": "ally",
+          "field": "item",
+          "op": "eq",
+          "value": "свиток",
+          "snapshot_before_dish": 10
+        },
+        {
+          "role": "patron",
+          "field": "id",
+          "op": "eq",
+          "value": "A",
+          "snapshot_before_dish": 10
+        },
+        {
+          "role": "main",
+          "field": "id",
+          "op": "eq",
+          "value": "B",
+          "snapshot_before_dish": 10
+        }
+      ],
+      "dish_facts": []
+    },
+    {
+      "id": "P2-10",
+      "before_dish": 10,
+      "signature": "Две горы",
+      "order_id": "P2",
+      "intended_recipient": "P2",
+      "actual_recipient": "P2",
+      "text": "Последний раз объясняю: твой заказчик — тот из оставшихся кандидатов, кто в круглой шапке. Я должен пережить пир.\n\nЕсли можешь, избавься также от гостя по имени Цай Вэй.\n\nНе трогай моего союзника: этот гость без украшений.\n\nНе ошибись с союзником: это Вэй Цзюнь.\n\nЕсли и теперь неясно: я — Сун Жэнь. Моё главное поручение касается гостя по имени Ло Чэнь.",
+      "conditions": [
+        {
+          "role": "patron",
+          "field": "hat",
+          "op": "eq",
+          "value": "круглая шапка",
+          "snapshot_before_dish": 10
+        },
+        {
+          "role": "side2",
+          "field": "id",
+          "op": "eq",
+          "value": "C",
+          "snapshot_before_dish": 10
+        },
+        {
+          "role": "ally",
+          "field": "jewel",
+          "op": "eq",
+          "value": "без украшения",
+          "snapshot_before_dish": 10
+        },
+        {
+          "role": "ally",
+          "field": "id",
+          "op": "eq",
+          "value": "D",
+          "snapshot_before_dish": 10
+        },
+        {
+          "role": "patron",
+          "field": "id",
+          "op": "eq",
+          "value": "F",
+          "snapshot_before_dish": 10
+        },
+        {
+          "role": "main",
+          "field": "id",
+          "op": "eq",
+          "value": "E",
+          "snapshot_before_dish": 10
+        }
+      ],
+      "dish_facts": []
+    }
+  ],
+  "timeline": [
+    {
+      "type": "briefing"
+    },
+    {
+      "type": "before",
+      "dish_id": "D01"
+    },
+    {
+      "type": "after",
+      "dish_id": "D01"
+    },
+    {
+      "type": "before",
+      "dish_id": "D02"
+    },
+    {
+      "type": "after",
+      "dish_id": "D02"
+    },
+    {
+      "type": "before",
+      "dish_id": "D03"
+    },
+    {
+      "type": "after",
+      "dish_id": "D03"
+    },
+    {
+      "type": "before",
+      "dish_id": "D04"
+    },
+    {
+      "type": "after",
+      "dish_id": "D04"
+    },
+    {
+      "type": "before",
+      "dish_id": "D05"
+    },
+    {
+      "type": "after",
+      "dish_id": "D05"
+    },
+    {
+      "type": "before",
+      "dish_id": "D06"
+    },
+    {
+      "type": "after",
+      "dish_id": "D06"
+    },
+    {
+      "type": "before",
+      "dish_id": "D07"
+    },
+    {
+      "type": "after",
+      "dish_id": "D07"
+    },
+    {
+      "type": "before",
+      "dish_id": "D08"
+    },
+    {
+      "type": "after",
+      "dish_id": "D08"
+    },
+    {
+      "type": "before",
+      "dish_id": "D09"
+    },
+    {
+      "type": "after",
+      "dish_id": "D09"
+    },
+    {
+      "type": "before",
+      "dish_id": "D10"
+    },
+    {
+      "type": "after",
+      "dish_id": "D10"
+    },
+    {
+      "type": "before",
+      "dish_id": "D11"
+    },
+    {
+      "type": "after",
+      "dish_id": "D11"
+    },
+    {
+      "type": "before",
+      "dish_id": "D12"
+    },
+    {
+      "type": "after",
+      "dish_id": "D12"
+    },
+    {
+      "type": "final"
+    }
+  ],
+  "source": {
+    "scenario_id": "visual-026",
+    "seed": 4025,
+    "feature_count": 4
+  }
+}

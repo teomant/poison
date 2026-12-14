@@ -1,0 +1,1309 @@
+{
+  "schema_version": "0.4.0",
+  "id": "C-DR-2-1-009-I31",
+  "title": "Звон фарфора",
+  "player_count": 2,
+  "guest_count": 6,
+  "stage_count": 4,
+  "rules": {
+    "starting_money": 0,
+    "stage_income": 35,
+    "budget_policy": "carry",
+    "carry_limit": null,
+    "tiebreak": "unspent",
+    "death_threshold": 2,
+    "hurt_threshold": 1,
+    "effects": [
+      -1,
+      0,
+      1
+    ],
+    "score": {
+      "main": [
+        0,
+        2,
+        5
+      ],
+      "side1": [
+        0,
+        1,
+        2
+      ],
+      "side2": [
+        0,
+        1,
+        2
+      ],
+      "ally": [
+        2,
+        1,
+        0
+      ]
+    },
+    "stage_lengths": [
+      3,
+      2,
+      2,
+      1
+    ],
+    "stage_slots": [
+      4,
+      3,
+      2,
+      1
+    ],
+    "exclusive_rule": "two_separate_bids_one_effect",
+    "preference_clarity": "rich",
+    "known_eater_count": 4,
+    "letter_schedule": "compact_templates_v1"
+  },
+  "features": [
+    "robe",
+    "hat",
+    "emblem",
+    "jewel",
+    "item",
+    "banner"
+  ],
+  "guests": [
+    {
+      "id": "A",
+      "name": "Лэй Шу",
+      "title": "Смотритель императорских садов",
+      "portrait_key": "a",
+      "public_initial": {
+        "seat": 4,
+        "robe": "белый",
+        "hat": "без головного убора",
+        "emblem": "тигр",
+        "jewel": "ожерелье",
+        "item": "веер",
+        "banner": "чёрное"
+      },
+      "hidden_initial": {},
+      "preferences": {
+        "F01": "love",
+        "F02": "love",
+        "F03": "neutral",
+        "F04": "neutral",
+        "F05": "love",
+        "F06": "love",
+        "F07": "interested",
+        "F08": "love",
+        "F09": "neutral",
+        "F10": "neutral",
+        "F11": "love",
+        "F12": "love"
+      }
+    },
+    {
+      "id": "B",
+      "name": "Чжоу Юнь",
+      "title": "Начальник почтовой службы",
+      "portrait_key": "b",
+      "public_initial": {
+        "seat": 2,
+        "robe": "чёрный",
+        "hat": "высокая шапка",
+        "emblem": "лотос",
+        "jewel": "без украшения",
+        "item": "без предмета",
+        "banner": "чёрное"
+      },
+      "hidden_initial": {},
+      "preferences": {
+        "F01": "interested",
+        "F02": "love",
+        "F03": "dislike",
+        "F04": "interested",
+        "F05": "love",
+        "F06": "dislike",
+        "F07": "love",
+        "F08": "dislike",
+        "F09": "dislike",
+        "F10": "love",
+        "F11": "neutral",
+        "F12": "neutral"
+      }
+    },
+    {
+      "id": "C",
+      "name": "Ло Чэнь",
+      "title": "Хранитель библиотек",
+      "portrait_key": "c",
+      "public_initial": {
+        "seat": 1,
+        "robe": "белый",
+        "hat": "корона",
+        "emblem": "лотос",
+        "jewel": "без украшения",
+        "item": "веер",
+        "banner": "серебряное"
+      },
+      "hidden_initial": {},
+      "preferences": {
+        "F01": "love",
+        "F02": "neutral",
+        "F03": "interested",
+        "F04": "love",
+        "F05": "neutral",
+        "F06": "neutral",
+        "F07": "dislike",
+        "F08": "love",
+        "F09": "neutral",
+        "F10": "love",
+        "F11": "neutral",
+        "F12": "dislike"
+      }
+    },
+    {
+      "id": "D",
+      "name": "Чжао Лин",
+      "title": "Главный архивист",
+      "portrait_key": "d",
+      "public_initial": {
+        "seat": 5,
+        "robe": "красный",
+        "hat": "корона",
+        "emblem": "дракон",
+        "jewel": "браслет",
+        "item": "без предмета",
+        "banner": "серебряное"
+      },
+      "hidden_initial": {},
+      "preferences": {
+        "F01": "dislike",
+        "F02": "love",
+        "F03": "love",
+        "F04": "love",
+        "F05": "dislike",
+        "F06": "interested",
+        "F07": "love",
+        "F08": "love",
+        "F09": "love",
+        "F10": "dislike",
+        "F11": "love",
+        "F12": "dislike"
+      }
+    },
+    {
+      "id": "E",
+      "name": "Гуань Хэ",
+      "title": "Посланник западных провинций",
+      "portrait_key": "e",
+      "public_initial": {
+        "seat": 6,
+        "robe": "красный",
+        "hat": "без головного убора",
+        "emblem": "лотос",
+        "jewel": "браслет",
+        "item": "без предмета",
+        "banner": "чёрное"
+      },
+      "hidden_initial": {},
+      "preferences": {
+        "F01": "neutral",
+        "F02": "interested",
+        "F03": "love",
+        "F04": "love",
+        "F05": "interested",
+        "F06": "love",
+        "F07": "neutral",
+        "F08": "interested",
+        "F09": "dislike",
+        "F10": "dislike",
+        "F11": "dislike",
+        "F12": "love"
+      }
+    },
+    {
+      "id": "F",
+      "name": "Гао Шань",
+      "title": "Начальник дворцовой стражи",
+      "portrait_key": "f",
+      "public_initial": {
+        "seat": 3,
+        "robe": "синий",
+        "hat": "высокая шапка",
+        "emblem": "тигр",
+        "jewel": "ожерелье",
+        "item": "чаша",
+        "banner": "серебряное"
+      },
+      "hidden_initial": {},
+      "preferences": {
+        "F01": "love",
+        "F02": "dislike",
+        "F03": "love",
+        "F04": "dislike",
+        "F05": "love",
+        "F06": "love",
+        "F07": "love",
+        "F08": "neutral",
+        "F09": "love",
+        "F10": "neutral",
+        "F11": "dislike",
+        "F12": "neutral"
+      }
+    }
+  ],
+  "food_catalog": [
+    {
+      "id": "F01",
+      "name": "Лапша с кунжутом"
+    },
+    {
+      "id": "F02",
+      "name": "Паровые клёцки"
+    },
+    {
+      "id": "F03",
+      "name": "Каштановое пюре"
+    },
+    {
+      "id": "F04",
+      "name": "Цитрусовый десерт"
+    },
+    {
+      "id": "F05",
+      "name": "Рисовые лепёшки"
+    },
+    {
+      "id": "F06",
+      "name": "Жасминовый чай"
+    },
+    {
+      "id": "F07",
+      "name": "Ореховые конфеты"
+    },
+    {
+      "id": "F08",
+      "name": "Пшеничные лепёшки"
+    },
+    {
+      "id": "F09",
+      "name": "Чай с османтусом"
+    },
+    {
+      "id": "F10",
+      "name": "Кунжутные шарики"
+    },
+    {
+      "id": "F11",
+      "name": "Золотистые пельмени"
+    },
+    {
+      "id": "F12",
+      "name": "Запечённая тыква"
+    }
+  ],
+  "dishes": [
+    {
+      "id": "D01",
+      "index": 1,
+      "stage": 1,
+      "auction_slots": 2,
+      "exclusive_allowed": true,
+      "food_id": "F01",
+      "name": "Лапша с кунжутом",
+      "eaters": [
+        "A",
+        "B",
+        "C",
+        "F"
+      ],
+      "public_preferences": {
+        "love": [
+          "A",
+          "C",
+          "F"
+        ],
+        "dislike": [
+          "D"
+        ],
+        "neutral": [
+          "E"
+        ],
+        "interested": [
+          "B"
+        ]
+      }
+    },
+    {
+      "id": "D02",
+      "index": 2,
+      "stage": 1,
+      "auction_slots": 1,
+      "exclusive_allowed": false,
+      "food_id": "F02",
+      "name": "Паровые клёцки",
+      "eaters": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "public_preferences": {
+        "love": [
+          "A",
+          "B",
+          "D"
+        ],
+        "dislike": [
+          "F"
+        ],
+        "neutral": [
+          "C"
+        ],
+        "interested": [
+          "E"
+        ]
+      }
+    },
+    {
+      "id": "D03",
+      "index": 3,
+      "stage": 1,
+      "auction_slots": 1,
+      "exclusive_allowed": false,
+      "food_id": "F03",
+      "name": "Каштановое пюре",
+      "eaters": [
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "public_preferences": {
+        "love": [
+          "D",
+          "E",
+          "F"
+        ],
+        "dislike": [
+          "B"
+        ],
+        "neutral": [
+          "A"
+        ],
+        "interested": [
+          "C"
+        ]
+      }
+    },
+    {
+      "id": "D04",
+      "index": 4,
+      "stage": 2,
+      "auction_slots": 2,
+      "exclusive_allowed": true,
+      "food_id": "F04",
+      "name": "Цитрусовый десерт",
+      "eaters": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "public_preferences": {
+        "love": [
+          "C",
+          "D",
+          "E"
+        ],
+        "dislike": [
+          "F"
+        ],
+        "neutral": [
+          "A"
+        ],
+        "interested": [
+          "B"
+        ]
+      }
+    },
+    {
+      "id": "D05",
+      "index": 5,
+      "stage": 2,
+      "auction_slots": 1,
+      "exclusive_allowed": false,
+      "food_id": "F05",
+      "name": "Рисовые лепёшки",
+      "eaters": [
+        "A",
+        "B",
+        "E",
+        "F"
+      ],
+      "public_preferences": {
+        "love": [
+          "A",
+          "B",
+          "F"
+        ],
+        "dislike": [
+          "D"
+        ],
+        "neutral": [
+          "C"
+        ],
+        "interested": [
+          "E"
+        ]
+      }
+    },
+    {
+      "id": "D06",
+      "index": 6,
+      "stage": 3,
+      "auction_slots": 1,
+      "exclusive_allowed": false,
+      "food_id": "F06",
+      "name": "Жасминовый чай",
+      "eaters": [
+        "A",
+        "C",
+        "E",
+        "F"
+      ],
+      "public_preferences": {
+        "love": [
+          "A",
+          "E",
+          "F"
+        ],
+        "dislike": [
+          "B"
+        ],
+        "neutral": [
+          "C"
+        ],
+        "interested": [
+          "D"
+        ]
+      }
+    },
+    {
+      "id": "D07",
+      "index": 7,
+      "stage": 3,
+      "auction_slots": 1,
+      "exclusive_allowed": false,
+      "food_id": "F07",
+      "name": "Ореховые конфеты",
+      "eaters": [
+        "A",
+        "B",
+        "D",
+        "F"
+      ],
+      "public_preferences": {
+        "love": [
+          "B",
+          "D",
+          "F"
+        ],
+        "dislike": [
+          "C"
+        ],
+        "neutral": [
+          "E"
+        ],
+        "interested": [
+          "A"
+        ]
+      }
+    },
+    {
+      "id": "D08",
+      "index": 8,
+      "stage": 4,
+      "auction_slots": 1,
+      "exclusive_allowed": false,
+      "food_id": "F08",
+      "name": "Пшеничные лепёшки",
+      "eaters": [
+        "A",
+        "C",
+        "D",
+        "F"
+      ],
+      "public_preferences": {
+        "love": [
+          "A",
+          "C",
+          "D"
+        ],
+        "dislike": [
+          "B"
+        ],
+        "neutral": [
+          "F"
+        ],
+        "interested": [
+          "E"
+        ]
+      }
+    }
+  ],
+  "public_events": [
+    {
+      "id": "E1",
+      "before_dish": 1,
+      "text": "За ширмой смолкает флейта. Распорядитель даёт знак подавать.",
+      "changes": []
+    },
+    {
+      "id": "E3",
+      "before_dish": 4,
+      "text": "Распорядитель просит двух гостей обменяться местами.\n\n**Лэй Шу занимает место №6. Гуань Хэ занимает место №4.**",
+      "changes": [
+        {
+          "guest_id": "A",
+          "field": "seat",
+          "value": 6
+        },
+        {
+          "guest_id": "E",
+          "field": "seat",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "E2",
+      "before_dish": 6,
+      "text": "Распорядитель завершает вручение памятных даров. В руках гостей видны новые предметы.\n\n**Чжоу Юнь держит чашу. Ло Чэнь держит чашу. Гуань Хэ держит чашу.**",
+      "changes": [
+        {
+          "guest_id": "B",
+          "field": "item",
+          "value": "чаша"
+        },
+        {
+          "guest_id": "C",
+          "field": "item",
+          "value": "чаша"
+        },
+        {
+          "guest_id": "E",
+          "field": "item",
+          "value": "чаша"
+        }
+      ]
+    },
+    {
+      "id": "E4",
+      "before_dish": 8,
+      "text": "Гонг возвещает последнюю часть пира. **Осталось подач: 1.**",
+      "changes": []
+    }
+  ],
+  "orders": [
+    {
+      "id": "P1",
+      "signature": "Падающая звезда",
+      "roles": {
+        "patron": "C",
+        "main": "B",
+        "side1": "A",
+        "side2": "D",
+        "ally": "E"
+      },
+      "motivation": "Ло Чэнь опасается за договорённость о дворцовых назначениях. Главное препятствие для нанимателя — Чжоу Юнь. Лэй Шу и Чжао Лин укрепляют положение соперника. Гуань Хэ хранит данное нанимателю обещание."
+    },
+    {
+      "id": "P2",
+      "signature": "Серебряный карп",
+      "roles": {
+        "patron": "F",
+        "main": "E",
+        "side1": "A",
+        "side2": "D",
+        "ally": "C"
+      },
+      "motivation": "Гао Шань помнит унижение на прошлой церемонии. За случившимся стоит Гуань Хэ. Лэй Шу и Чжао Лин помогли сопернику. Ло Чэнь обещает нанимателю поддержку."
+    }
+  ],
+  "messages": [
+    {
+      "id": "P1-L01",
+      "before_dish": 1,
+      "signature": "Падающая звезда",
+      "order_id": "P1",
+      "intended_recipient": "P1",
+      "actual_recipient": "P1",
+      "text": "Пока кисть не коснулась листа, легко вообразить, что времени сколько угодно. Лучше прочти сейчас. **Пока не подано первое блюдо, запомни, как выглядит стол. Меня ищи только среди тех, кто сидит под серебряным знаменем, и тех, кто одет в красное.**\n\n**Того, ради кого я взялся за кисть, ищи среди тех, кто не одет в красное.**\n\nНа краю листа ещё осталось место для нескольких слов о подаче. **Тот, кто перед первой подачей одет в чёрное, попробует первое блюдо.**",
+      "conditions": [
+        {
+          "role": "patron",
+          "field": "id",
+          "op": "ne",
+          "value": "A",
+          "snapshot_before_dish": 1
+        },
+        {
+          "role": "patron",
+          "field": "id",
+          "op": "ne",
+          "value": "B",
+          "snapshot_before_dish": 1
+        },
+        {
+          "role": "main",
+          "field": "robe",
+          "op": "ne",
+          "value": "красный",
+          "snapshot_before_dish": 1
+        }
+      ],
+      "dish_facts": [
+        {
+          "dish_id": "D01",
+          "guest_id": "B",
+          "eats": true
+        }
+      ],
+      "visual_cues": [
+        {
+          "phrase": "сидит под серебряным знаменем",
+          "field": "banner",
+          "value": "серебряное"
+        },
+        {
+          "phrase": "одет в красное",
+          "field": "robe",
+          "value": "красный"
+        },
+        {
+          "phrase": "не одет в красное",
+          "field": "robe",
+          "value": "красный"
+        },
+        {
+          "phrase": "одет в чёрное",
+          "field": "robe",
+          "value": "чёрный"
+        }
+      ]
+    },
+    {
+      "id": "P2-L01",
+      "before_dish": 1,
+      "signature": "Серебряный карп",
+      "order_id": "P2",
+      "intended_recipient": "P2",
+      "actual_recipient": "P2",
+      "text": "Слова тоже имеют цену. Сегодня я доверю бумаге лишь те, за которые готов отвечать. **Пока не подано первое блюдо, запомни, как выглядит стол. Если хочешь узнать, кто оставил эту печать, ищи среди тех, кто не носит корону.**\n\n**Того, ради кого я взялся за кисть, ищи среди тех, кто не носит высокую шапку.**\n\nНа краю листа ещё осталось место для нескольких слов о подаче. **Тот, кто перед первой подачей одет в чёрное, попробует первое блюдо.**",
+      "conditions": [
+        {
+          "role": "patron",
+          "field": "hat",
+          "op": "ne",
+          "value": "корона",
+          "snapshot_before_dish": 1
+        },
+        {
+          "role": "main",
+          "field": "hat",
+          "op": "ne",
+          "value": "высокая шапка",
+          "snapshot_before_dish": 1
+        }
+      ],
+      "dish_facts": [
+        {
+          "dish_id": "D01",
+          "guest_id": "B",
+          "eats": true
+        }
+      ],
+      "visual_cues": [
+        {
+          "phrase": "одет в чёрное",
+          "field": "robe",
+          "value": "чёрный"
+        }
+      ]
+    },
+    {
+      "id": "P1-L02",
+      "before_dish": 2,
+      "signature": "Падающая звезда",
+      "order_id": "P1",
+      "intended_recipient": "P1",
+      "actual_recipient": "P1",
+      "text": "Лист можно укрыть рукавом. Взгляд спрятать труднее, так что дай ему сперва побродить по залу. **Запомни гостей перед подачей №2. Первая из двух второстепенных целей — тот, кто не носит браслет.**\n\n**Вторую второстепенную цель ищи только среди тех, кто сидит под чёрным знаменем, и тех, кто ничего не держит в руках.**\n\n**Моего союзника ищи только среди тех, кто сидит под чёрным знаменем, и тех, кто ничего не держит в руках.**",
+      "conditions": [
+        {
+          "role": "side1",
+          "field": "jewel",
+          "op": "ne",
+          "value": "браслет",
+          "snapshot_before_dish": 2
+        },
+        {
+          "role": "side2",
+          "field": "id",
+          "op": "ne",
+          "value": "C",
+          "snapshot_before_dish": 2
+        },
+        {
+          "role": "side2",
+          "field": "id",
+          "op": "ne",
+          "value": "F",
+          "snapshot_before_dish": 2
+        },
+        {
+          "role": "ally",
+          "field": "id",
+          "op": "ne",
+          "value": "C",
+          "snapshot_before_dish": 2
+        },
+        {
+          "role": "ally",
+          "field": "id",
+          "op": "ne",
+          "value": "F",
+          "snapshot_before_dish": 2
+        }
+      ],
+      "dish_facts": [],
+      "visual_cues": [
+        {
+          "phrase": "сидит под чёрным знаменем",
+          "field": "banner",
+          "value": "чёрное"
+        }
+      ]
+    },
+    {
+      "id": "P2-L02",
+      "before_dish": 2,
+      "signature": "Серебряный карп",
+      "order_id": "P2",
+      "intended_recipient": "P2",
+      "actual_recipient": "P2",
+      "text": "При дворе приучаются замечать край рукава прежде, чем поднимают глаза. Начнём с этого же. **Запомни гостей перед подачей №2. Первая из двух второстепенных целей — тот, кто не носит высокую шапку.**\n\n**Вторая из двух второстепенных целей — тот, кто носит головной убор.**\n\n**Мой союзник — тот, кто носит головной убор.**",
+      "conditions": [
+        {
+          "role": "side1",
+          "field": "hat",
+          "op": "ne",
+          "value": "высокая шапка",
+          "snapshot_before_dish": 2
+        },
+        {
+          "role": "side2",
+          "field": "hat",
+          "op": "ne",
+          "value": "без головного убора",
+          "snapshot_before_dish": 2
+        },
+        {
+          "role": "ally",
+          "field": "hat",
+          "op": "ne",
+          "value": "без головного убора",
+          "snapshot_before_dish": 2
+        }
+      ],
+      "dish_facts": []
+    },
+    {
+      "id": "P1-L03",
+      "before_dish": 3,
+      "signature": "Падающая звезда",
+      "order_id": "P1",
+      "intended_recipient": "P1",
+      "actual_recipient": "P1",
+      "text": "Пока сургуч стынет, я держу кисть над листом. Имени на нём пока не будет. **Запомни гостей перед подачей №3. Если хочешь узнать, кто оставил эту печать, ищи среди тех, кто держит предмет в руках.**\n\n**Того, ради кого я взялся за кисть, ищи среди тех, кто не сидит под серебряным знаменем.**",
+      "conditions": [
+        {
+          "role": "patron",
+          "field": "item",
+          "op": "ne",
+          "value": "без предмета",
+          "snapshot_before_dish": 3
+        },
+        {
+          "role": "main",
+          "field": "banner",
+          "op": "ne",
+          "value": "серебряное",
+          "snapshot_before_dish": 3
+        }
+      ],
+      "dish_facts": [],
+      "visual_cues": [
+        {
+          "phrase": "не сидит под серебряным знаменем",
+          "field": "banner",
+          "value": "серебряное"
+        }
+      ]
+    },
+    {
+      "id": "P2-L03",
+      "before_dish": 3,
+      "signature": "Серебряный карп",
+      "order_id": "P2",
+      "intended_recipient": "P2",
+      "actual_recipient": "P2",
+      "text": "Оставлю на бумаге печать. Прочее придётся различить по тому, что остаётся на виду. **Запомни гостей перед подачей №3. Если хочешь узнать, кто оставил эту печать, ищи среди тех, кто носит высокую шапку.**\n\n**Того, ради кого я взялся за кисть, ищи среди тех, кто сидит с непокрытой головой.**",
+      "conditions": [
+        {
+          "role": "patron",
+          "field": "hat",
+          "op": "eq",
+          "value": "высокая шапка",
+          "snapshot_before_dish": 3
+        },
+        {
+          "role": "main",
+          "field": "hat",
+          "op": "eq",
+          "value": "без головного убора",
+          "snapshot_before_dish": 3
+        }
+      ],
+      "dish_facts": []
+    },
+    {
+      "id": "P1-L04",
+      "before_dish": 4,
+      "signature": "Падающая звезда",
+      "order_id": "P1",
+      "intended_recipient": "P1",
+      "actual_recipient": "P1",
+      "text": "Мне нужно меньше слов и больше внимания к каждой строке. **Запомни гостей перед подачей №4. Первая второстепенная цель — тот, кто находится под чёрным знаменем.**\n\n**Вторая второстепенная цель — тот, кто носит браслет.**\n\n**Мой союзник — тот, кто носит браслет.**\n\n**Взгляни на гостей перед подачей №6. Главная цель — тот, кто будет держать чашу.**\n\nС блюдами можно говорить проще. **На подаче №4 Чжоу Юнь попробует блюдо «Цитрусовый десерт».**",
+      "conditions": [
+        {
+          "role": "side1",
+          "field": "banner",
+          "op": "eq",
+          "value": "чёрное",
+          "snapshot_before_dish": 4
+        },
+        {
+          "role": "side2",
+          "field": "jewel",
+          "op": "eq",
+          "value": "браслет",
+          "snapshot_before_dish": 4
+        },
+        {
+          "role": "ally",
+          "field": "jewel",
+          "op": "eq",
+          "value": "браслет",
+          "snapshot_before_dish": 4
+        },
+        {
+          "role": "main",
+          "field": "item",
+          "op": "eq",
+          "value": "чаша",
+          "snapshot_before_dish": 6
+        }
+      ],
+      "dish_facts": [
+        {
+          "dish_id": "D04",
+          "guest_id": "B",
+          "eats": true
+        }
+      ],
+      "visual_cues": [
+        {
+          "phrase": "находится под чёрным знаменем",
+          "field": "banner",
+          "value": "чёрное"
+        }
+      ]
+    },
+    {
+      "id": "P2-L04",
+      "before_dish": 4,
+      "signature": "Серебряный карп",
+      "order_id": "P2",
+      "intended_recipient": "P2",
+      "actual_recipient": "P2",
+      "text": "Отдели существенное от того, что можно оставить на полях. **Запомни гостей перед подачей №4. Первая второстепенная цель — тот, кто не носит корону.**\n\n**Вторая второстепенная цель — тот, кто не носит высокую шапку.**\n\n**Мой союзник — тот, кто не носит высокую шапку.**\n\n**Взгляни на гостей перед подачей №6. Главная цель — тот, кто будет держать чашу.**\n\nОстаток бумаги оставлю столу. **На подаче №4 Чжоу Юнь попробует блюдо «Цитрусовый десерт».**",
+      "conditions": [
+        {
+          "role": "side1",
+          "field": "hat",
+          "op": "ne",
+          "value": "корона",
+          "snapshot_before_dish": 4
+        },
+        {
+          "role": "side2",
+          "field": "hat",
+          "op": "ne",
+          "value": "высокая шапка",
+          "snapshot_before_dish": 4
+        },
+        {
+          "role": "ally",
+          "field": "hat",
+          "op": "ne",
+          "value": "высокая шапка",
+          "snapshot_before_dish": 4
+        },
+        {
+          "role": "main",
+          "field": "item",
+          "op": "eq",
+          "value": "чаша",
+          "snapshot_before_dish": 6
+        }
+      ],
+      "dish_facts": [
+        {
+          "dish_id": "D04",
+          "guest_id": "B",
+          "eats": true
+        }
+      ]
+    },
+    {
+      "id": "P1-L05",
+      "before_dish": 5,
+      "signature": "Падающая звезда",
+      "order_id": "P1",
+      "intended_recipient": "P1",
+      "actual_recipient": "P1",
+      "text": "Бумаги за один вечер уходит больше, чем я рассчитывал. С этого места буду писать яснее. **Чжао Лин — вторая второстепенная цель.**\n\n**Гуань Хэ — мой союзник.**",
+      "conditions": [
+        {
+          "role": "side2",
+          "field": "id",
+          "op": "eq",
+          "value": "D",
+          "snapshot_before_dish": 5
+        },
+        {
+          "role": "ally",
+          "field": "id",
+          "op": "eq",
+          "value": "E",
+          "snapshot_before_dish": 5
+        }
+      ],
+      "dish_facts": []
+    },
+    {
+      "id": "P1-X",
+      "before_dish": 5,
+      "signature": "Падающая звезда",
+      "order_id": "P1",
+      "intended_recipient": "P1",
+      "actual_recipient": "P2",
+      "text": "Дворцовая бумага тонка. Сверни её после прочтения, пока строки ещё обращены к тебе. **На подаче №5 Ло Чэнь оставит нетронутым блюдо «Рисовые лепёшки».**",
+      "conditions": [],
+      "dish_facts": [
+        {
+          "dish_id": "D05",
+          "guest_id": "C",
+          "eats": false
+        }
+      ]
+    },
+    {
+      "id": "P2-L05",
+      "before_dish": 5,
+      "signature": "Серебряный карп",
+      "order_id": "P2",
+      "intended_recipient": "P2",
+      "actual_recipient": "P2",
+      "text": "Я бы предпочёл обойтись одним письмом. Раз уж приходится писать ещё одно, приглядись к следующему. **Чжао Лин — вторая второстепенная цель.**\n\n**Ло Чэнь — мой союзник.**",
+      "conditions": [
+        {
+          "role": "side2",
+          "field": "id",
+          "op": "eq",
+          "value": "D",
+          "snapshot_before_dish": 5
+        },
+        {
+          "role": "ally",
+          "field": "id",
+          "op": "eq",
+          "value": "C",
+          "snapshot_before_dish": 5
+        }
+      ],
+      "dish_facts": []
+    },
+    {
+      "id": "P2-X",
+      "before_dish": 5,
+      "signature": "Серебряный карп",
+      "order_id": "P2",
+      "intended_recipient": "P2",
+      "actual_recipient": "P1",
+      "text": "Печать высохнет. До тех пор держи лист за край. **На подаче №5 Ло Чэнь оставит нетронутым блюдо «Рисовые лепёшки».**",
+      "conditions": [],
+      "dish_facts": [
+        {
+          "dish_id": "D05",
+          "guest_id": "C",
+          "eats": false
+        }
+      ]
+    },
+    {
+      "id": "P1-L06",
+      "before_dish": 6,
+      "signature": "Падающая звезда",
+      "order_id": "P1",
+      "intended_recipient": "P1",
+      "actual_recipient": "P1",
+      "text": "Разверни письмо, которое я прислал перед подачей №4. Сверь строку о предмете в руках с тем, что было видно перед подачей №6.\n\nПока я выбираю учтивое слово, время уходит. Вот без него. **На подаче №6 Ло Чэнь попробует блюдо «Жасминовый чай».**",
+      "conditions": [],
+      "dish_facts": [
+        {
+          "dish_id": "D06",
+          "guest_id": "C",
+          "eats": true
+        }
+      ]
+    },
+    {
+      "id": "P2-L06",
+      "before_dish": 6,
+      "signature": "Серебряный карп",
+      "order_id": "P2",
+      "intended_recipient": "P2",
+      "actual_recipient": "P2",
+      "text": "Разверни письмо, которое я прислал перед подачей №4. Сверь строку о предмете в руках с тем, что было видно перед подачей №6.\n\nМне надоело платить чернилами за обороты речи. Оставлю только существенное. **На подаче №6 Ло Чэнь попробует блюдо «Жасминовый чай».**",
+      "conditions": [],
+      "dish_facts": [
+        {
+          "dish_id": "D06",
+          "guest_id": "C",
+          "eats": true
+        }
+      ]
+    },
+    {
+      "id": "P1-CONF",
+      "before_dish": 7,
+      "signature": "Падающая звезда",
+      "order_id": "P1",
+      "intended_recipient": "P1",
+      "actual_recipient": "P1",
+      "text": "На поклоны у двора время найдётся всегда. У меня его всё меньше. **Чжоу Юнь — главная цель.**\n\n**Лэй Шу — первая второстепенная цель.**",
+      "conditions": [
+        {
+          "role": "main",
+          "field": "id",
+          "op": "eq",
+          "value": "B",
+          "snapshot_before_dish": 7
+        },
+        {
+          "role": "side1",
+          "field": "id",
+          "op": "eq",
+          "value": "A",
+          "snapshot_before_dish": 7
+        }
+      ],
+      "dish_facts": []
+    },
+    {
+      "id": "P2-CONF",
+      "before_dish": 7,
+      "signature": "Серебряный карп",
+      "order_id": "P2",
+      "intended_recipient": "P2",
+      "actual_recipient": "P2",
+      "text": "На поклоны у двора время найдётся всегда. У меня его всё меньше. **Гуань Хэ — главная цель.**\n\n**Лэй Шу — первая второстепенная цель.**",
+      "conditions": [
+        {
+          "role": "main",
+          "field": "id",
+          "op": "eq",
+          "value": "E",
+          "snapshot_before_dish": 7
+        },
+        {
+          "role": "side1",
+          "field": "id",
+          "op": "eq",
+          "value": "A",
+          "snapshot_before_dish": 7
+        }
+      ],
+      "dish_facts": []
+    },
+    {
+      "id": "P1-L08",
+      "before_dish": 8,
+      "signature": "Падающая звезда",
+      "order_id": "P1",
+      "intended_recipient": "P1",
+      "actual_recipient": "P1",
+      "text": "Мне некогда дописывать поклон. Остальное скажу прямо, пока ещё есть минута. **Меня зовут Ло Чэнь.**\n\nЗа столом всё и без того слишком долго обсуждают. Здесь хватит одной строки. **На подаче №8 Гуань Хэ оставит нетронутым блюдо «Пшеничные лепёшки».**",
+      "conditions": [
+        {
+          "role": "patron",
+          "field": "id",
+          "op": "eq",
+          "value": "C",
+          "snapshot_before_dish": 8
+        }
+      ],
+      "dish_facts": [
+        {
+          "dish_id": "D08",
+          "guest_id": "E",
+          "eats": false
+        }
+      ]
+    },
+    {
+      "id": "P2-L08",
+      "before_dish": 8,
+      "signature": "Серебряный карп",
+      "order_id": "P2",
+      "intended_recipient": "P2",
+      "actual_recipient": "P2",
+      "text": "Я больше не намерен тратить бумагу на любезности. По существу. **Меня зовут Гао Шань.**\n\nИ про стол, пока меня не позвали на очередной поклон. **На подаче №8 Гуань Хэ оставит нетронутым блюдо «Пшеничные лепёшки».**",
+      "conditions": [
+        {
+          "role": "patron",
+          "field": "id",
+          "op": "eq",
+          "value": "F",
+          "snapshot_before_dish": 8
+        }
+      ],
+      "dish_facts": [
+        {
+          "dish_id": "D08",
+          "guest_id": "E",
+          "eats": false
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "type": "briefing"
+    },
+    {
+      "type": "before",
+      "dish_id": "D01"
+    },
+    {
+      "type": "after",
+      "dish_id": "D01"
+    },
+    {
+      "type": "before",
+      "dish_id": "D02"
+    },
+    {
+      "type": "after",
+      "dish_id": "D02"
+    },
+    {
+      "type": "before",
+      "dish_id": "D03"
+    },
+    {
+      "type": "after",
+      "dish_id": "D03"
+    },
+    {
+      "type": "before",
+      "dish_id": "D04"
+    },
+    {
+      "type": "after",
+      "dish_id": "D04"
+    },
+    {
+      "type": "before",
+      "dish_id": "D05"
+    },
+    {
+      "type": "after",
+      "dish_id": "D05"
+    },
+    {
+      "type": "before",
+      "dish_id": "D06"
+    },
+    {
+      "type": "after",
+      "dish_id": "D06"
+    },
+    {
+      "type": "before",
+      "dish_id": "D07"
+    },
+    {
+      "type": "after",
+      "dish_id": "D07"
+    },
+    {
+      "type": "before",
+      "dish_id": "D08"
+    },
+    {
+      "type": "after",
+      "dish_id": "D08"
+    },
+    {
+      "type": "final"
+    }
+  ],
+  "source": {
+    "profile": "DRAMA_INFO",
+    "batch": "information",
+    "seed": 241200,
+    "curve": "gradual",
+    "twist_field": "item",
+    "twist_before_dish": 6,
+    "schedule": {
+      "twist": 6,
+      "targets": [
+        1
+      ],
+      "main": 6,
+      "minor": 5,
+      "patron": 8,
+      "pair_at": 4,
+      "forecast": 4
+    },
+    "base_id": "DR-2-1-009",
+    "public_level": "rich",
+    "private_level": "sparse",
+    "public_by_stage": [
+      "rich",
+      "rich",
+      "rich",
+      "rich"
+    ],
+    "private_by_stage": [
+      "sparse",
+      "sparse",
+      "sparse",
+      "sparse"
+    ],
+    "public_menu_mode": "at_dish",
+    "delayed_public_fields": [],
+    "letter_renderer": "compact_templates_v1"
+  },
+  "prologue": "Край подноса чуть задевает фарфор, и в галерее на миг становится тихо. Слуга продолжает путь, словно ничего не случилось.",
+  "data_revision": "v044-1e9a6be271af"
+}

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f1e7">
+  <meta name="description" content="Сопровождение настольной игры «Пир четырёх печатей».">
+  <title>Пир четырёх печатей</title>
+  <link rel="icon" href="./seal.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./" aria-label="Пир четырёх печатей, к выбору сценария">
+        <img src="./seal.svg" alt="" width="40" height="40">
+        <span>Пир четырёх печатей</span>
+      </a>
+      <nav aria-label="Материалы для игры">
+        <a href="./rules.html" target="_blank" rel="noopener">Правила</a>
+        <a href="./player-sheet.pdf" target="_blank" rel="noopener">Лист игрока</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell" tabindex="-1">
+    <noscript>Для раскрытия сценария включите JavaScript. Правила и печатный лист доступны по ссылкам выше.</noscript>
+    <p id="status" role="status">Загружаем сценарии…</p>
+
+    <section id="setup" class="setup" aria-labelledby="setup-title" hidden>
+      <article class="invitation">
+        <div class="invitation-frame">
+          <div id="scenario-preview" class="invitation-copy" aria-live="polite">
+            <span class="eyebrow">Сценарий пира</span>
+            <h2 id="scenario-title"></h2>
+            <p id="scenario-prologue"></p>
+            <button type="button" id="copy-code" class="code-button" title="Скопировать код сценария"></button>
+            <p id="copy-status" class="copy-status" role="status"></p>
+          </div>
+        </div>
+      </article>
+
+      <div class="setup-card">
+        <div>
+          <p class="eyebrow">Настольная игра с цифровым сопровождением</p>
+          <h1 id="setup-title" tabindex="-1">Подготовка к пиру</h1>
+        </div>
+
+        <fieldset>
+          <legend>Количество игроков</legend>
+          <div class="choices table-size" id="table-size"></div>
+        </fieldset>
+
+        <div class="scenario-controls">
+          <button id="random-scenario" class="button secondary" type="button"><span aria-hidden="true">◇</span> Случайный сценарий</button>
+          <form id="code-form" class="code-form">
+            <label for="scenario-code">Код сценария</label>
+            <div class="code-entry">
+              <input id="scenario-code" placeholder="C-DR-…" aria-describedby="code-error" spellcheck="false" autocomplete="off" autocapitalize="characters">
+              <button class="button secondary" type="submit">Найти</button>
+            </div>
+            <p id="code-error" class="form-error" role="alert" hidden></p>
+          </form>
+        </div>
+
+        <fieldset>
+          <legend>Экран</legend>
+          <div class="choices screen-choice">
+            <label><input type="radio" name="screen" value="common" checked><span>Общий</span></label>
+            <label><input type="radio" name="screen" value="personal"><span>Личный</span></label>
+          </div>
+        </fieldset>
+        <div id="player-field" class="player-field" hidden>
+          <label for="player-number">Номер игрока</label>
+          <select id="player-number"></select>
+        </div>
+
+        <div class="setup-actions">
+          <button id="open-scenario" type="button" class="button primary">Открыть пир</button>
+          <button id="restart-scenario" type="button" class="button text-button" hidden>Начать заново</button>
+        </div>
+        <p class="setup-hint">Передайте код всем игрокам. Каждый выбирает свой номер на личном экране.</p>
+        <p id="open-error" class="form-error" role="alert" hidden></p>
+      </div>
+    </section>
+
+    <section id="game" aria-labelledby="game-title" hidden>
+      <header class="game-header">
+        <div class="game-heading">
+          <h1 id="game-title" tabindex="-1"></h1>
+          <div class="game-heading-meta">
+            <p id="game-mode" class="eyebrow"></p>
+            <p id="game-heading-detail" class="game-heading-detail"></p>
+          </div>
+        </div>
+        <div class="game-header-tools">
+          <div class="game-code-area">
+            <div class="game-code-control">
+              <label class="game-code-field">
+                Код сценария
+                <input id="game-code" readonly>
+              </label>
+              <button type="button" id="copy-game-code" class="button primary" aria-label="Скопировать код сценария">
+                <span class="copy-icon" aria-hidden="true"></span>Копировать
+              </button>
+            </div>
+            <p id="game-copy-status" class="copy-status" role="status"></p>
+          </div>
+          <button class="button secondary" id="back-to-setup" type="button">Выбор сценария</button>
+        </div>
+      </header>
+
+      <div id="game-tabs" class="tabs" role="tablist" aria-label="Личный экран" hidden>
+        <button id="tab-feast" type="button" role="tab" aria-controls="feast-panel" aria-selected="true">Пир</button>
+        <button id="tab-letters" type="button" role="tab" aria-controls="letters-panel" aria-selected="false" tabindex="-1">Письма <span id="letter-count" class="count" hidden></span></button>
+      </div>
+      <div id="feast-panel"></div>
+      <div id="letters-panel" role="tabpanel" aria-labelledby="tab-letters" hidden></div>
+    </section>
+
+    <p id="storage-notice" role="status" hidden>Этот браузер не сохраняет шаг. Оставьте страницу открытой до конца пира.</p>
+  </main>
+  <footer id="game-footer" class="game-footer" hidden>
+    <nav class="shell step-navigation" aria-label="Шаги сценария">
+      <button type="button" id="previous-step" class="button secondary"><span aria-hidden="true">←</span> Назад</button>
+      <div class="step-status" id="step-status" aria-live="polite"></div>
+      <button type="button" id="next-step" class="button primary">Далее <span aria-hidden="true">→</span></button>
+    </nav>
+  </footer>
+
+  <dialog id="confirmation" aria-labelledby="confirmation-title" aria-describedby="confirmation-text">
+    <form method="dialog">
+      <h2 id="confirmation-title"></h2>
+      <p id="confirmation-text"></p>
+      <div class="dialog-actions">
+        <button class="button secondary" value="cancel" autofocus>Отмена</button>
+        <button class="button primary" value="confirm" id="confirmation-accept"></button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
