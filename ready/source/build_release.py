@@ -10,8 +10,8 @@ from render_letters import library, render
 from validate_drama import belief_track
 
 R=Path(__file__).resolve().parents[1]
-INCOME_PROFILES = {'equal': [35, 35, 35, 35], 'front': [50, 40, 30, 20]}
-MANIFEST_FIELDS = {'id', 'title', 'prologue', 'twist_field', 'income_profile', 'early_known_role'}
+RELEASE_STAGE_INCOME = (50, 40, 30, 20)
+MANIFEST_FIELDS = {'id', 'title', 'prologue', 'twist_field', 'early_known_role'}
 
 def load(p):return json.loads(p.read_text())
 def dump(p,o):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(o,ensure_ascii=False,indent=2)+'\n')
@@ -73,19 +73,8 @@ def build_scenario(base, manifest, eligible, schema):
     assert manifest['twist_field'] == base['source']['twist_field']
     scenario = copy.deepcopy(base)
     scenario.update(title=manifest['title'], prologue=manifest['prologue'])
-    profile = manifest.get('income_profile')
     role = manifest.get('early_known_role')
     allowed = {'title', 'prologue'}
-    if 'income_profile' in manifest:
-        if profile not in INCOME_PROFILES:
-            raise ValueError(f"Invalid income profile for {base['id']}: {profile}")
-        income = INCOME_PROFILES[profile]
-        assert len(income) == scenario['stage_count'] and sum(income) == 140
-        assert scenario['rules']['starting_money'] == 0 and scenario['rules']['budget_policy'] == 'carry'
-        assert scenario['rules']['carry_limit'] is None
-        scenario['rules']['stage_income_by_stage'] = list(income)
-        assert {key: value for key, value in scenario['rules'].items() if key != 'stage_income_by_stage'} == base['rules']
-        allowed.add('rules')
     if 'early_known_role' in manifest:
         if role not in {'side1', 'side2', 'ally'} or eligible.get(base['id']) != role:
             raise ValueError(f"Unverified early role for {base['id']}: {role}")
@@ -94,6 +83,10 @@ def build_scenario(base, manifest, eligible, schema):
     assert {key: value for key, value in scenario.items() if key not in allowed} == {
         key: value for key, value in base.items() if key not in allowed
     }
+    assert len(RELEASE_STAGE_INCOME) == scenario['stage_count'] and sum(RELEASE_STAGE_INCOME) == 140
+    assert scenario['rules']['starting_money'] == 0 and scenario['rules']['budget_policy'] == 'carry'
+    assert scenario['rules']['carry_limit'] is None
+    scenario['rules']['stage_income_by_stage'] = list(RELEASE_STAGE_INCOME)
     add_dish_interest(scenario)
     scenario.pop('data_revision', None)
     revision = sha256(json.dumps(scenario, sort_keys=True).encode()).hexdigest()[:12]
@@ -134,5 +127,5 @@ def main():
     for path,s in pending:dump(path,s)
     dump(R/'release_catalog.json',release)
     write_scenario_guide(release)
-    print('release:',len(release),'scenarios;',sum('income_profile' in entry or 'early_known_role' in entry for entry in manifest),'early-play variants; schema valid')
+    print('release:',len(release),'scenarios;',sum('early_known_role' in entry for entry in manifest),'early-role variants; schema valid')
 if __name__=='__main__':main()

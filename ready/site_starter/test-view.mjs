@@ -65,6 +65,12 @@ for(const c of catalog){
 }
 
 const release=JSON.parse(readFileSync(new URL('release_catalog.json',root),'utf8'));
+for(const entry of release){
+ const scenario=JSON.parse(readFileSync(new URL(entry.path,root),'utf8'));
+ assert.deepEqual(scenario.rules.stage_income_by_stage,[50,40,30,20],entry.id);
+ const starts=scenario.timeline.map((_,step)=>project(scenario,step)).filter(view=>view.atStageStart);
+ assert.deepEqual(starts.map(view=>view.budget.income),[50,40,30,20],entry.id);
+}
 for(const players of [2,3,4,5,6]){
  const control=JSON.parse(readFileSync(new URL(release.find(entry=>entry.player_count===players).path,root),'utf8'));
  for(const income of [[35,35,35,35],[50,40,30,20]]){
