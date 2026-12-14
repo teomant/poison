@@ -1,6 +1,6 @@
 # Пир четырёх печатей
 
-Настольная игра на 2–6 участников с цифровым сопровождением. Начните с [правил v0.4.4](RULES.md) и [памятки плейтеста](PLAYTEST.md). Печатайте по одному [универсальному листу A4](ready/print/player_sheet_aligned.pdf) на игрока. Сайт и лист используют постоянные номера гостей.
+Настольная игра на 2–6 участников с цифровым сопровождением. Начните с [правил v0.4.4](RULES.md) и [памятки плейтеста](PLAYTEST.md). Печатайте по одному [универсальному листу A4](ready/print/player_sheet_role_notes_A4.pdf) на игрока. Сайт и лист используют постоянные номера гостей.
 
 ## Запуск сайта
 
@@ -54,4 +54,4 @@ python -m pip install selenium
 python ready/site_starter/test_browser.py http://127.0.0.1:8000/
 ```
 
-Скрипт принимает `--firefox`, `--geckodriver` и `--screenshots`. Сборщик копирует загруженный `ready/print/player_sheet_aligned.pdf` в `dist/player-sheet.pdf` без преобразования. `print_player_sheet.py` генерирует предыдущую форму.
+Скрипт принимает `--firefox`, `--geckodriver` и `--screenshots`. Сборщик копирует `ready/print/player_sheet_role_notes_A4.pdf` в `dist/player-sheet.pdf` без преобразования. Чтобы пересобрать печатный лист после правок, установите ReportLab и запустите `python ready/source/print_player_sheet.py`. Скрипт использует DejaVu Sans. При необходимости укажите путь к шрифтам через `--font-dir`.
